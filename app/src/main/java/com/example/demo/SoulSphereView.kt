@@ -108,7 +108,7 @@ class SoulSphereView @JvmOverloads constructor(
                 SphereDot(
                     theta = Random.nextFloat() * PI.toFloat(),
                     phi = Random.nextFloat() * 2 * PI.toFloat(),
-                    baseSize = 2f + Random.nextFloat() * 3f,
+                    baseSize = 4f + Random.nextFloat() * 5f,
                     flickerSpeed = 0.01f + Random.nextFloat() * 0.03f,
                     flickerOffset = Random.nextFloat() * 2 * PI.toFloat(),
                     nickname = nicknames[i % nicknames.size]

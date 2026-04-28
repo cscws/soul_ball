@@ -20,36 +20,36 @@
 15-->[androidx.core:core:1.12.0] /Users/chengcui/.gradle/caches/8.11.1/transforms/fdaee2fd5b28411bf6248d75081a48f8/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:5:5-20:19
+17-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:5:5-20:19
 18        android:allowBackup="true"
-18-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:6:9-35
+18-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:6:9-35
 19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 19-->[androidx.core:core:1.12.0] /Users/chengcui/.gradle/caches/8.11.1/transforms/fdaee2fd5b28411bf6248d75081a48f8/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 20        android:debuggable="true"
 21        android:extractNativeLibs="false"
 22        android:icon="@mipmap/ic_launcher"
-22-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:7:9-43
+22-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:7:9-43
 23        android:label="@string/app_name"
-23-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:8:9-41
+23-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:8:9-41
 24        android:supportsRtl="true"
-24-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:9:9-35
+24-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:9:9-35
 25        android:theme="@style/Theme.AndroidDemo" >
-25-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:10:9-49
+25-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:10:9-49
 26        <activity
-26-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:12:9-19:20
+26-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:12:9-19:20
 27            android:name="com.example.demo.MainActivity"
-27-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:13:13-41
+27-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:13:13-41
 28            android:exported="true" >
-28-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:14:13-36
+28-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:14:13-36
 29            <intent-filter>
-29-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:15:13-18:29
+29-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:15:13-18:29
 30                <action android:name="android.intent.action.MAIN" />
-30-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:16:17-69
-30-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:16:25-66
+30-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:16:17-69
+30-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:16:25-66
 31
 32                <category android:name="android.intent.category.LAUNCHER" />
-32-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:17:17-77
-32-->/Users/chengcui/Desktop/AI/AndroidDemo/app/src/main/AndroidManifest.xml:17:27-74
+32-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:17:17-77
+32-->/Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:17:27-74
 33            </intent-filter>
 34        </activity>
 35
