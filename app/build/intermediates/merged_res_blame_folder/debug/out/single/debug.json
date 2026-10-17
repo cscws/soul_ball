@@ -1,18 +1,38 @@
 [
     {
-        "merged": "com.example.demo.app-merged_res-31:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.example.demo.app-main-33:/drawable/ic_launcher_foreground.xml"
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.demo.app-merged_res-31:/layout_activity_loading_animation.xml.flat",
+        "source": "com.example.demo.app-main-33:/layout/activity_loading_animation.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/layout_activity_aurora.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/layout/activity_aurora.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/layout_activity_soul_ball.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/layout/activity_soul_ball.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/layout_activity_floating_ball.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/layout/activity_floating_ball.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-merged_res-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/chengcui/.gradle/daemon/8.11.1/com.example.demo.app-main-33:/drawable/ic_launcher_foreground.xml"
     },
     {
         "merged": "com.example.demo.app-merged_res-31:/layout_activity_main.xml.flat",
         "source": "com.example.demo.app-main-33:/layout/activity_main.xml"
-    },
-    {
-        "merged": "com.example.demo.app-merged_res-31:/drawable_ic_launcher_background.xml.flat",
-        "source": "com.example.demo.app-main-33:/drawable/ic_launcher_background.xml"
-    },
-    {
-        "merged": "com.example.demo.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "com.example.demo.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
     }
 ]

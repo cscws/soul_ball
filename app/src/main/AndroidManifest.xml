@@ -17,6 +17,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".SoulBallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FloatingBallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AuroraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoadingAnimationActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

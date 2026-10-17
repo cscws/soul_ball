@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-22:12
-INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-22:12
-INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-22:12
-INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-22:12
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:1-34:12
 MERGED from [com.google.android.material:material:1.11.0] /Users/chengcui/.gradle/caches/8.11.1/transforms/6bd3b3ac3ea40303ba004474264c013f/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/chengcui/.gradle/caches/8.11.1/transforms/8c6299daef043ef59ea49af4b512a8c0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/chengcui/.gradle/caches/8.11.1/transforms/57f14ba3e04555c46c4ea27a5cdc7a86/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
@@ -56,8 +56,8 @@ MERGED from [androidx.print:print:1.0.0] /Users/chengcui/.gradle/caches/8.11.1/t
 	xmlns:android
 		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:2:11-69
 application
-ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:5:5-20:19
-INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:5:5-20:19
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:5:5-32:19
+INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:5:5-32:19
 MERGED from [com.google.android.material:material:1.11.0] /Users/chengcui/.gradle/caches/8.11.1/transforms/6bd3b3ac3ea40303ba004474264c013f/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /Users/chengcui/.gradle/caches/8.11.1/transforms/6bd3b3ac3ea40303ba004474264c013f/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/chengcui/.gradle/caches/8.11.1/transforms/8c6299daef043ef59ea49af4b512a8c0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
@@ -106,6 +106,30 @@ category#android.intent.category.LAUNCHER
 ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:17:17-77
 	android:name
 		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:17:27-74
+activity#com.example.demo.SoulBallActivity
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:20:9-22:40
+	android:exported
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:22:13-37
+	android:name
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:21:13-45
+activity#com.example.demo.FloatingBallActivity
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:23:9-25:40
+	android:exported
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:24:13-49
+activity#com.example.demo.AuroraActivity
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:26:9-28:40
+	android:exported
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:27:13-43
+activity#com.example.demo.LoadingAnimationActivity
+ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:29:9-31:40
+	android:exported
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml:30:13-53
 uses-sdk
 INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/chengcui/Desktop/AI/DemoSoulBall/app/src/main/AndroidManifest.xml

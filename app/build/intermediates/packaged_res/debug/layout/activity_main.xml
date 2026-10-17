@@ -1,12 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout
+<LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center_horizontal"
+    android:background="#0A0A14">
 
-    <com.example.demo.SoulSphereView
-        android:id="@+id/soulSphere"
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="动画效果"
+        android:textSize="28sp"
+        android:textColor="#FFCDD2"
+        android:textStyle="bold"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnSoulBall"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="60dp"
+        android:text="Soul 球形动画"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF6EC7"
+        android:layout_marginBottom="16dp" />
 
-</FrameLayout>
+    <Button
+        android:id="@+id/btnFloatingBall"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="悬浮球"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7B2FF7"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnAurora"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="极光流动"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#00AA77"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnLoading"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="星璇加载动画"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4169E1"
+        android:layout_marginBottom="16dp" />
+
+</LinearLayout>

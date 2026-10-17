@@ -32,6 +32,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name="com.example.demo.SoulBallActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.demo.FloatingBallActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.demo.AuroraActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.demo.LoadingAnimationActivity"
+            android:exported="false" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"
